@@ -11,6 +11,7 @@ a { color:var(--link); }
 .muted { color:var(--muted); }
 .back { margin:0 0 1em; }
 .hero { text-align:center; padding:24px 0 8px; }
-.comet { width:120px; height:120px; }
+.logo { margin:0; }
+.logo img { display:block; width:100%; height:auto; border-radius:16px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:10px 0; }
 ul { padding-left:1.2em; }
