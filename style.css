@@ -15,3 +15,12 @@ a { color:var(--link); }
 .logo img { display:block; width:100%; height:auto; border-radius:16px; }
 .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin:10px 0; }
 ul { padding-left:1.2em; }
+
+.hero { padding-top:0; }
+.game { display:flex; align-items:center; gap:14px; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:12px; margin:10px 0; color:var(--fg); text-decoration:none; }
+.game img { border-radius:16px; flex:none; width:64px; height:64px; }
+.game .t { flex:1; min-width:0; line-height:1.35; }
+.game .t b { display:block; }
+.game .t .muted { font-size:.88rem; }
+.game .get { flex:none; background:#16803c; color:#fff; font-weight:700; font-size:.88rem; border-radius:99px; padding:9px 14px; white-space:nowrap; }
+@media (max-width:480px) { .game { flex-wrap:wrap; } .game .t { flex:1 1 60%; } .game .get { flex:1 1 100%; text-align:center; padding:11px; } }
